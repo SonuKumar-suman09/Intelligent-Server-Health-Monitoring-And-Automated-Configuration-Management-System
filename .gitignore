@@ -1,0 +1,56 @@
+# Git Ignore Rules
+# OS and Editor Artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment Variables & Secrets
+.env
+*.env.local
+*.pem
+*.key
+*.crt
+*.csr
+id_rsa
+id_rsa.pub
+known_hosts
+
+# Docker and Local Volumes
+docker/volumes/*
+!docker/volumes/.gitkeep
+
+# Terraform Local State & Provider Cache
+terraform/.terraform/
+terraform/**/*.tfstate*
+terraform/terraform.tfstate.d/
+terraform/*.tfvars
+terraform/*.tfplan
+terraform/tfplan
+!terraform/terraform.tfvars.example
+
+# Puppet Dynamic Data & SSL
+puppet/ssl/
+puppet/environments/production/modules/*/pkg/
+
+# Logs & Temporary Files
+*.log
+
+# DevOps Command Center (Backend & Frontend)
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/instance/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+/tmp/
